@@ -734,9 +734,9 @@ body::after {
 }
 
 /* DevOps project card */
-.devops-card {
+/* .devops-card {
     border-style: dashed;
-}
+} */
 
 .project-icon {
     width: 52px;
